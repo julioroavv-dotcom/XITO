@@ -1,0 +1,16 @@
+{
+  "name": "XITO",
+  "symbol": "XITO",
+  "description": "One tomato. One world. XITO is an experimental tomato-inspired token on Solana Devnet. Test tokens have no monetary value.",
+  "image": "https://raw.githubusercontent.com/julioroavv-dotcom/XITO/main/logo.png",
+  "external_url": "https://github.com/julioroavv-dotcom/XITO",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/julioroavv-dotcom/XITO/main/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
